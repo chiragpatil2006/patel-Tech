@@ -1,0 +1,826 @@
+/* ===========================
+   GOOGLE FONT & RESET
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+    radial-gradient(circle at top left,#16213e,#0b1220 60%,#05070d);
+
+    color:white;
+
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+nav{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 8%;
+
+    position:fixed;
+
+    top:0;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.05);
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-size:40px;
+
+    font-weight:800;
+
+    color:white;
+
+}
+
+.logo span{
+
+    color:#00ffae;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:#00ffae;
+
+}
+
+.nav-btn{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#00ffae;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero{
+
+    width:90%;
+
+    margin:160px auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+.hero-left{
+
+    flex:1;
+
+}
+
+.tag{
+
+    display:inline-block;
+
+    background:#17344d;
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    color:#00ffae;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1{
+
+    font-size:75px;
+
+    line-height:90px;
+
+}
+
+.hero h1 span{
+
+    color:#00ffae;
+
+}
+
+.hero-text{
+
+    margin-top:25px;
+
+    color:#bdbdbd;
+
+    line-height:32px;
+
+    font-size:18px;
+
+}
+
+.hero-buttons{
+
+    margin-top:40px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.explore{
+
+    background:#00ffae;
+
+    color:black;
+
+    border:none;
+
+    padding:18px 35px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.latest{
+
+    background:transparent;
+
+    color:white;
+
+    border:2px solid #00ffae;
+
+    padding:18px 35px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+}
+
+.hero-right{
+
+    flex:1;
+
+}
+
+.hero-right img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 40px rgba(0,255,174,.2);
+
+}
+/* ===========================
+      FEATURED SECTION
+=========================== */
+
+.featured{
+
+    width:90%;
+    margin:100px auto;
+
+}
+
+.featured h2{
+
+    font-size:40px;
+    margin-bottom:40px;
+
+}
+
+.feature-card{
+
+    display:flex;
+
+    gap:40px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 60px rgba(0,255,174,.15);
+
+}
+
+.feature-card img{
+
+    width:50%;
+    object-fit:cover;
+
+}
+
+.feature-content{
+
+    padding:45px;
+
+}
+
+.feature-content span{
+
+    color:#00ffae;
+
+    font-weight:bold;
+
+}
+
+.feature-content h3{
+
+    margin-top:15px;
+
+    font-size:42px;
+
+    line-height:55px;
+
+}
+
+.feature-content p{
+
+    margin:30px 0;
+
+    color:#c7c7c7;
+
+    line-height:32px;
+
+}
+
+.feature-content button{
+
+    padding:15px 35px;
+
+    background:#00ffae;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+      LATEST ARTICLES
+=========================== */
+
+.latest-news{
+
+    width:90%;
+    margin:120px auto;
+
+}
+
+.latest-news h2{
+
+    font-size:40px;
+    margin-bottom:50px;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 40px rgba(0,255,174,.2);
+
+}
+
+.card img{
+
+    width:100%;
+    height:230px;
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    padding:25px;
+
+    font-size:24px;
+
+}
+
+.card p{
+
+    padding:0 25px 25px;
+
+    color:#00ffae;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+      NEWSLETTER
+=========================== */
+
+.newsletter{
+
+    width:80%;
+
+    margin:140px auto;
+
+    text-align:center;
+
+    padding:70px;
+
+    background:linear-gradient(135deg,#00ffae,#00b894);
+
+    border-radius:25px;
+
+    color:#111;
+
+}
+
+.newsletter h2{
+
+    font-size:45px;
+
+}
+
+.newsletter p{
+
+    margin:20px 0 40px;
+
+    font-size:18px;
+
+}
+
+.newsletter input{
+
+    width:420px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    outline:none;
+
+    font-size:17px;
+
+}
+
+.newsletter button{
+
+    margin-left:15px;
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#111;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+/* ===========================
+        FOOTER
+=========================== */
+
+footer{
+
+    margin-top:100px;
+
+    padding:70px 8%;
+
+    background:#08111f;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+footer h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+footer h2 span{
+
+    color:#00ffae;
+
+}
+
+footer p{
+
+    color:#bdbdbd;
+
+    margin-bottom:20px;
+
+}
+
+footer small{
+
+    color:#888;
+
+}
+
+/* ===========================
+      SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#09101d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00ffae;
+
+    border-radius:30px;
+
+}
+
+/* ===========================
+      ANIMATIONS
+=========================== */
+
+.hero-left{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.hero-right{
+
+    animation:slideRight 1s ease;
+
+}
+
+.feature-card{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.card{
+
+    animation:fadeUp 1.5s ease;
+
+}
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-70px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(70px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+      BUTTON EFFECTS
+=========================== */
+
+button{
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 25px rgba(0,255,174,.35);
+
+}
+
+.feature-content button:hover{
+
+    background:#fff;
+
+}
+
+.newsletter button:hover{
+
+    background:#222;
+
+}
+
+/* ===========================
+      IMAGE EFFECT
+=========================== */
+
+.hero-right img{
+
+    transition:.5s;
+
+}
+
+.hero-right img:hover{
+
+    transform:scale(1.03);
+
+}
+
+.card img{
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .feature-card{
+
+        flex-direction:column;
+
+    }
+
+    .feature-card img{
+
+        width:100%;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        padding:20px;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    .hero h1{
+
+        font-size:48px;
+
+        line-height:60px;
+
+    }
+
+    .hero-text{
+
+        font-size:16px;
+
+    }
+
+    .newsletter{
+
+        width:92%;
+
+        padding:40px 20px;
+
+    }
+
+    .newsletter input{
+
+        width:100%;
+
+        margin-bottom:20px;
+
+    }
+
+    .newsletter button{
+
+        width:100%;
+
+        margin-left:0;
+
+    }
+
+}
+
+/* ===========================
+      SELECTION COLOR
+=========================== */
+
+::selection{
+
+    background:#00ffae;
+
+    color:black;
+
+}
